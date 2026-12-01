@@ -6,9 +6,9 @@ Entry for the make.fun bounty
 
 ## The line
 
-> DEAD LETTERS: a detective game where you deliver mail to the dead — and every letter you open rewrites who killed them.
+> DEAD LETTERS: a detective game where you deliver mail to the dead, and every letter you open rewrites who killed them.
 
-119 characters. Names the game, shows the hook (delivering mail to the dead),
+118 characters. Names the game, shows the hook (delivering mail to the dead),
 and the twist (every letter you open rewrites who killed them) — a detective
 game where the evidence itself changes the crime.
 

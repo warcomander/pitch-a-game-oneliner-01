@@ -1,24 +1,18 @@
-"""DEAD LETTERS — pitch a game in one line.
+"""DEAD LETTERS — a one-line pitch for a game that does not exist yet."""
 
-One line, 119 characters, pitching an original game idea to a publisher:
-a detective game where you deliver mail to the dead, and every letter
-you open rewrites who killed them. Names the game, shows the hook
-(delivering mail to the dead), and the twist (each letter rewrites the murder).
-"""
+# One line, 118 characters, naming the game, its hook, and its twist.
+from os import environ
+from pathlib import Path
 
-import os
+PITCH = "DEAD LETTERS: a detective game where you deliver mail to the dead, and every letter you open rewrites who killed them."
 
-LINE = "DEAD LETTERS: a detective game where you deliver mail to the dead — and every letter you open rewrites who killed them."
-OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+DESTINATION = Path(environ.get("MAKEFUN_OUTPUT_DIR", "/output")) / "entry.txt"
 
 
-def main():
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    entry_path = os.path.join(OUTPUT_DIR, "entry.txt")
-    with open(entry_path, "w", encoding="utf-8") as handle:
-        handle.write(LINE + "\n")
-    print(LINE)
+def run() -> None:
+    DESTINATION.parent.mkdir(parents=True, exist_ok=True)
+    DESTINATION.write_text(PITCH + "\n", encoding="utf-8")
+    print(PITCH)
 
 
-if __name__ == "__main__":
-    main()
+run()
